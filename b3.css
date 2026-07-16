@@ -1,0 +1,69 @@
+body{
+    background: rgba(238, 245, 243, 0.05);
+}
+h1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: .3em;
+    text-align: center;
+}
+.m1{
+    padding: 20px;
+    margin: 20px;
+    border: 5px solid;
+    width: 300px;
+    height: 50px;
+    color: rgb(9, 12, 3);
+    background-color: rgb(10, 228, 39);
+    border-radius: 50px;
+}
+.m2{
+    padding: 20px;
+    margin: 50px;
+    border: 5px solid;
+    width: 300px;
+    height: 50px;
+    color: rgb(9, 12, 3);
+    background-color: rgb(10, 228, 39);
+    border-radius: 50px;
+    left: 50%;
+    display: flex;
+    position: relative;
+}
+.m3{
+    padding: 20px;
+    margin: 20px;
+    border: 5px solid;
+    width: 300px;
+    height: 50px;
+        color: rgb(9, 12, 3);
+    background-color: rgb(10, 228, 39);
+    border-radius: 50px;
+}
+.m4{
+    padding: 20px;
+    margin: 20px;
+    border: 5px solid;
+    width: 300px;
+    height: 50px;
+    color: rgb(9, 12, 3);
+    background-color: rgb(10, 228, 39);
+    border-radius: 50px;
+    left: 50%;
+    display: flex;
+    position: relative;
+    align-items: center;
+}
+button{
+    width: 15%;
+    color: rgb(155, 19, 49);
+    background-color: rgb(16, 10, 132);
+    text-transform: capitalize;
+    text-decoration: none;
+    border-radius: 30px;
+}
+button:hover{
+    color: mediumpurple;
+    background-color: beige;
+}
